@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogo de Adivinhação</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Jogo de Adivinhação</h1>
+
+      <p class="explanation">
+        Eu escolhi um número entre <strong>1</strong> e <strong>100</strong>.
+        Você tem <strong id="tentativasMax"></strong> tentativas para adivinhar.
+      </p>
+
+      <form id="jogoForm">
+        <input
+          id="palpite"
+          type="number"
+          min="1"
+          max="100"
+          placeholder="Digite seu palpite"
+          required
+        />
+        <button type="submit">Chutar</button>
+      </form>
+
+      <p id="mensagem" class="mensagem"></p>
+      <p id="tentativasRestantes" class="tentativas"></p>
+
+      <button id="reiniciar" class="reiniciar" type="button">
+        Reiniciar jogo
+      </button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
